@@ -1,3 +1,4 @@
+
 # Data Cleaning & Reporting Automation
 
 ## Project Overview
@@ -28,7 +29,7 @@ The project uses a synthetic retail sales dataset containing 15,000 original rec
 ## Data Cleaning Results
 
 | Metric | Result |
-|---|---:|
+
 | Original records | 15,000 |
 | Cleaned records | 14,880 |
 | Duplicate records removed | 120 |
@@ -74,3 +75,6 @@ The interactive dashboard includes:
 ## Project Note
 
 The dataset is synthetic and was created for educational and portfolio demonstration purposes. The business findings are based on this generated dataset and do not represent actual company performance.
+
+# data-cleaning-reporting-automation
+50c6d6f85ebf826aeb610fb36a4f5529b43d0966
